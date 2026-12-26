@@ -56,7 +56,7 @@ Integrated Sensing and Communication (ISAC) · 6G Wireless Networks · Semantic 
 
 ## Professional Experience
 
-### Software Development Intern | *Business Automation Limited, Dhaka*
+### Software Development Intern (Unpaid) | *Business Automation Limited, Dhaka*
 **February 2024 – April 2024**
 - Developed full-stack web application features using **Laravel (PHP)**, **MySQL**, and **RESTful APIs**
 - Gained exposure to deploying and maintaining machine learning models in production
