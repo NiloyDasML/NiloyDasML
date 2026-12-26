@@ -6,174 +6,118 @@
 
 ---
 
-## About Me  
+## About Me
 
-**Graduate Student in Information and Communication Engineering** at *Noakhali Science and Technology University* (CGPA: **3.90/4.00**, **Ranked 1st in Class**).  
-My research centers on building **robust, interpretable, and efficient AI systems for medical imaging and diagnostics**, emphasizing:  
-- **Explainable machine learning** for clinical decision support  
-- **Lightweight deep learning architectures** for healthcare applications  
+**M.Sc. student and Research Assistant in Information and Communication Engineering** at *Noakhali Science and Technology University* (B.Sc. CGPA: **3.90/4.00**, **ranked 1st in the graduating class**).
 
-**Currently seeking fully funded PhD positions (Fall 2026)** in **Computer Science**, focusing on *Healthcare AI, Medical Image Analysis, and Interpretable Deep Learning.*
+My current research is on **AI for next-generation wireless communication and ISAC** and on **quantum machine learning**. My earlier work applied **explainable machine learning** to clinical decision support.
 
 ---
 
-## Education  
+## Education
 
 | **Degree** | **Institution** | **Duration** | **Result** |
-|------------|-----------------|--------------|------------|
-| **B.Sc. (Engg.) in Information and Communication Engineering** | Noakhali Science and Technology University (NSTU) | 2020–2025 | CGPA: **3.90/4.00** <br> **Ranked 1st in Class** |
-| **Higher Secondary Certificate** | Narsingdi Imperial College | 2017–2019 | GPA: **5.00/5.00** |
-| **Secondary School Certificate** | Brahmondi Kamini Kishore Moulik Govt. High School | 2012–2016 | GPA: **5.00/5.00** |
+|---|---|---|---|
+| **M.Sc. in Information and Communication Engineering** | NSTU | Expected 2027 | In progress |
+| **B.Sc. (Engg.) in Information and Communication Engineering** | NSTU | 2020–2025 | CGPA **3.90/4.00** |
+| **Higher Secondary Certificate** | Narsingdi Imperial College | 2017–2019 | GPA **5.00/5.00** |
+| **Secondary School Certificate** | Brahmondi Kamini Kishore Moulik Govt. High School | 2012–2016 | GPA **5.00/5.00** |
 
 ---
 
-## Research Interests  
+## Research Interests
 
--  Explainable AI (XAI) for Clinical Decision Support  
--  Medical Image Analysis & Diagnostics  
--  Image Restoration & Denoising  
--  Quantum-Classical Hybrid Machine Learning  
--  Computer Vision for Healthcare  
+Integrated Sensing and Communication (ISAC) · 6G Wireless Networks · Semantic Communication · Federated Learning · Quantum Machine Learning · Explainable AI
 
 ---
 
-## Publications  
+## Publications
 
-### **Peer-Reviewed**
-- **Niloy Das**, Md Bipul Hossain, Apurba Adhikary, *et al.* (2024).  
-  **"Enlightened prognosis: Hepatitis prediction with an explainable machine learning approach."**  
-  *PLOS ONE*, 19(12), e0319078. [[DOI](https://doi.org/10.1371/journal.pone.0319078)]
+### Journal Articles
+- **Niloy Das**, Md. Bipul Hossain, Apurba Adhikary, *et al.* “Enlightened prognosis: Hepatitis prediction with an explainable machine learning approach.” *PLOS ONE*, 20(4), e0319078, 2025. [DOI](https://doi.org/10.1371/journal.pone.0319078)
+- Mirza Raquib, **Niloy Das**, *et al.* “PSO-XAI: An Optimized and Interpretable Approach for Breast Cancer Diagnosis.” *Applied Computational Intelligence and Soft Computing*, 2026. [DOI](https://doi.org/10.1155/acis/2884363)
 
-### **Under Review**
-- **Niloy Das**, Mirza Raquib, *et al.* (2025).  
-  **PSO-XAI: An optimized and interpretable approach for breast cancer diagnosis.**  
-  [arXiv:2510.20611](https://arxiv.org/abs/2510.20611)
+### Conference Papers
+- Sheikh Salman Hassan, Apurba Adhikary, **Niloy Das**, *et al.* “OTFS-Enabled ISAC Scheduling for LEO Satellite with Reconfigurable Holographic Surfaces Using a Transformer Approach.” *IEEE WCNC*, 2026. [Preprint](https://doi.org/10.36227/techrxiv.177078189.91778386/v1)
+- **Niloy Das**, *et al.* “Domain-Aware Hybrid Quantum Learning via Correlation-Guided Circuit Design for Crime Pattern Analytics.” *IEEE i-COSTE*, 2026 (presented). [arXiv](https://arxiv.org/abs/2604.07389)
+- Mubarra Ayesha Chowdhury, Apurba Adhikary, **Niloy Das**, *et al.* “An IoT-Driven Framework for Earthquake Forecasting Using Satellite Imagery, Machine Learning, and Sensor Data.” *MIET*, 2026 (presented).
+- Fabiha Muniat, **Niloy Das**, *et al.* “A Multi-Method Framework for Depression Detection.” *IEEE COMPAS*, 2026 (presented).
 
-- Shatabdi Acharjee, Mirza Raquib, Shourav Dey, **Niloy Das**, *et al.* (2025).  
-  **Hybrid approach for automated thyroid nodule detection using EfficientNet-B3-ViT with explainable AI.**
+### Under Review
+- **Niloy Das**, *et al.* “Edge-Assisted Quantum-Classical Hybrid Architectures for Domain and Correlation-Aware Crime Pattern Analytics.” *IEEE Transactions on AI*.
+- **Niloy Das**, *et al.* “An Explainable AI Framework for ISAC in Holographic MIMO-Aided Energy-Efficient 6G Networks.” *IEEE OJ-COMS*.
+- S. M. Abtahiul Alam, **Niloy Das**, *et al.* “A VAE-Driven Multi-Task Satellite-Aided Semantic Communication Framework for 6G-Enabled Connected Autonomous Vehicles.” *IEEE ICC*. [arXiv](https://arxiv.org/abs/2607.13494)
 
-- Sheikh Salman Hassan, Apurba Adhikary, **Niloy Das**, *et al.* (2025).  
-  **Intelligent OTFS-ISAC scheduling in RHS-enabled LEO satellites: A transformer-based approach.**
-
-- **Niloy Das**, Sheikh Salman Hassan, *et al.* (2025).  
-  **Edge-Assisted Quantum-Classical Hybrid Framework for Crime Pattern Learning and Classification.**
-
-### **In Preparation**
-- **Niloy Das**, *et al.* (2025).  
-  **EMADNet: Enhanced Multi-Scale Adaptive Denoising Network for Image Restoration.**  
-  *Target: IEEE Transactions on Image Processing*
+### In Preparation
+- Transformer-Based OTFS-ISAC Scheduling in Cooperative LEO RHS Systems with Physics-Aware Learning.
+- FedISAC+: Resource-Aware Federated ISAC Framework for 6G mmWave Networks.
 
 ---
 
-## Professional Experience  
+## Professional Experience
 
-### **Software Development Intern** | *Business Automation Limited, Dhaka*  
-**February 2024 – April 2024**  
-- Developed full-stack web applications using **Laravel (PHP)**, **MySQL**, and **RESTful APIs**  
-- Selected as **Top-10 Intern**; invited to final interview round  
+### Software Development Intern | *Business Automation Limited, Dhaka*
+**February 2024 – April 2024**
+- Developed full-stack web application features using **Laravel (PHP)**, **MySQL**, and **RESTful APIs**
+- Gained exposure to deploying and maintaining machine learning models in production
 
-### **Telecommunications Training** | *Bangladesh Telecommunications Company Limited (BTCL)*  
-**November 2024 – December 2024**  
-- Completed training in **network infrastructure, planning, and optimization**  
+### Telecommunications Training | *Bangladesh Telecommunications Company Limited (BTCL)*
+**November 2024 – December 2024**
+- Completed training in network infrastructure, planning, and optimization
 
 ---
 
-## Technical Skills  
+## Technical Skills
 
 | **Domain** | **Skills & Tools** |
-|-------------|--------------------|
-| **Deep Learning & Computer Vision** | PyTorch (Primary), TensorFlow/Keras, Custom CNNs, Attention Mechanisms, Medical Image Processing |
-| **Machine Learning & XAI** | Scikit-learn, Ensemble Models, SHAP, LIME, Feature Engineering, Model Interpretability |
-| **Quantum Computing** | Qiskit (VQE, QAOA), PennyLane, Hybrid Quantum-Classical Models |
-| **Programming & Tools** | Python, C/C++, MATLAB, OpenCV, NumPy, Pandas, Matplotlib, Git/GitHub, Linux, Jupyter, LaTeX/Overleaf |
+|---|---|
+| **Programming** | Python, C/C++, MATLAB |
+| **Deep Learning & ML** | PyTorch, TensorFlow/Keras, Scikit-learn, Transformers, SHAP, LIME |
+| **Quantum Computing** | Qiskit, PennyLane (VQE, QAOA) |
+| **Tools** | Git/GitHub, Linux, Jupyter, LaTeX |
 
 ---
 
-## Featured Projects  
+## Featured Projects
 
-### [**EMADNet – Bachelor's Thesis**](https://github.com/NiloyDasML/EMADNet_thesis)
-> **Enhanced Multi-Scale Adaptive Denoising Network** for image restoration  
-- Novel CNN architecture integrating *multi-scale feature extraction* and *dual attention mechanisms*  
-- Handles Gaussian, Salt-and-Pepper, and Speckle noise robustly across datasets  
-- **Framework:** PyTorch  
-- Manuscript in preparation for *IEEE Transactions on Image Processing*
+### [EMADNet: Bachelor’s Thesis](https://github.com/NiloyDasML/EMADNet_thesis)
+CNN for image denoising with multi-scale features, adaptive filtering, and dual attention (PSNR 40+ dB, SSIM 0.998).
 
----
+### [Hepatitis Prediction with XAI](https://github.com/NiloyDasML/Hepatitis_Research)
+Interpretable ensemble ML framework (99.25% accuracy), published in *PLOS ONE*.
 
-### [**Hepatitis Prediction with XAI**](https://github.com/NiloyDasML/Hepatitis_Research)
-> Explainable ensemble ML framework for hepatitis classification  
-- SHAP-based interpretability & clinically relevant feature discovery  
-- Published in *PLOS ONE* (IF: **3.7**)  
-- Combines performance with medical interpretability  
+### [Breast Cancer Diagnosis: PSO-XAI](https://github.com/NiloyDasML/Breast_cancer_diagnosis_research)
+PSO-based optimization with explainable outputs (99.1% accuracy).
 
----
+### [Quantum-Classical Hybrid Models](https://github.com/NiloyDasML/Quantum_classical_analysis)
+Variational quantum circuits for spatiotemporal crime pattern learning.
 
-### [**Breast Cancer Diagnosis – PSO-XAI**](https://github.com/NiloyDasML/Breast_cancer_diagnosis_research)
-> Particle Swarm Optimization (PSO) for feature selection in breast cancer detection  
-- Hybrid optimized ML pipeline with explainable outputs  
-- Under review | [arXiv preprint](https://arxiv.org/abs/2510.20611)
+### Flood Detection and Mapping
+Deep learning segmentation of satellite imagery to delineate affected regions.
 
 ---
 
-### [**Quantum-Classical Hybrid Models**](https://github.com/NiloyDasML/Quantum_classical_analysis)
-> Hybrid framework for *spatiotemporal crime pattern learning*  
-- Implemented using **Qiskit**  
-- Uses *Variational Quantum Circuits (VQE, QAOA)* for efficient pattern extraction  
+## Code Availability
+
+Most research repositories are private. Code is available on request for academic review, collaboration, and research verification: [dasnil684@gmail.com](mailto:dasnil684@gmail.com)
 
 ---
 
-### [**Computer Vision for Environmental Applications**](#)
-> Flood detection and mapping through segmentation techniques  
-- Processed satellite imagery to delineate and quantify affected regions  
-- Applied deep learning for mask generation and environmental characteristic extraction  
+## Honors & Awards
+- **Dean’s Award** (2026), 2nd place, Faculty of Engineering and Technology, NSTU
+- **University Merit-Based Scholarship** (2020–2025)
 
 ---
 
-## Code Availability  
-
-Most research code repositories are maintained as **private** to protect intellectual property and ensure responsible sharing.  
-
-**Full implementation code is available upon request for:**
-- Academic review and collaboration
-- PhD application evaluation
-- Research verification purposes
-
-**Request Access:** [dasnil684@gmail.com](mailto:dasnil684@gmail.com)
+## Leadership & Service
+- **Vice President**, ICE Programming Club, NSTU (March 2024 – October 2025)
+- **Volunteer**, Flood Relief Operations, Manusher Jonno Manush Foundation (August 2024)
 
 ---
 
-## Leadership & Service  
-
-### **Vice President** | *ICE Programming Club, NSTU*  
-**March 2024 – October 2025**  
-
-### **Volunteer** | *Flood Relief Operations*  
-**August 2024** | *Manusher Jonno Manush Foundation*  
+## Languages
+Bangla (Native) · English (Fluent, IELTS 7.5)
 
 ---
 
-## Languages  
-
-- 🇧🇩 **Bangla** (Native)  
-- 🇬🇧 **English** (Fluent)  
-
----
-
-## References  
-
-| **Name** | **Position** | **Institution** | **Contact** |
-|----------|--------------|-----------------|-------------|
-| **Dr. Anupam Kumar Bairagi** | Professor, Computer Science & Engineering | Khulna University | anupam@cse.ku.ac.bd <br> +880-130-456-2229 |
-| **Dr. Apurba Adhikary** | Associate Professor, ICE | Noakhali Science & Technology University | apurba@nstu.edu.bd <br> +880-174-394-7031 |
-
----
-
-## Contact  
-
-📧 **Email:** [dasnil684@gmail.com](mailto:dasnil684@gmail.com)  
-📞 **Phone:** +880-1974-337950  
-📍 **Location:** Narsingdi, Dhaka, Bangladesh  
-
----
-
-*Open to collaborations and PhD opportunities in Healthcare AI, Medical Imaging, and Quantum Machine Learning.*  
+📍 Narsingdi, Dhaka, Bangladesh · 📧 [dasnil684@gmail.com](mailto:dasnil684@gmail.com)
