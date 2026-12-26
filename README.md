@@ -18,10 +18,10 @@ My current research is on **AI for next-generation wireless communication and IS
 
 | **Degree** | **Institution** | **Duration** | **Result** |
 |---|---|---|---|
-| **M.Sc. in Information and Communication Engineering** | NSTU | Expected 2027 | In progress |
+| **M.Sc. in Information and Communication Engineering** | NSTU | 2025 – present | In progress |
 | **B.Sc. (Engg.) in Information and Communication Engineering** | NSTU | 2020–2025 | CGPA **3.90/4.00** |
 | **Higher Secondary Certificate** | Narsingdi Imperial College | 2017–2019 | GPA **5.00/5.00** |
-| **Secondary School Certificate** | Brahmondi Kamini Kishore Moulik Govt. High School | 2012–2016 | GPA **5.00/5.00** |
+| **Secondary School Certificate** | Brahmondi Kamini Kishore Moulik Govt. High School | 2012–2017 | GPA **5.00/5.00** |
 
 ---
 
@@ -111,7 +111,7 @@ Most research repositories are private. Code is available on request for academi
 
 ## Leadership & Service
 - **Vice President**, ICE Programming Club, NSTU (March 2024 – October 2025)
-- **Volunteer**, Flood Relief Operations, Manusher Jonno Manush Foundation (August 2024)
+- **Volunteer**, Flood Relief Operations, Manusher Jonno Manush Foundation (August 2024, one program)
 
 ---
 
