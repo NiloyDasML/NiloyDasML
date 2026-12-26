@@ -8,7 +8,7 @@
 
 ## About Me
 
-**M.Sc. student and Research Assistant in Information and Communication Engineering** at *Noakhali Science and Technology University* (B.Sc. CGPA: **3.90/4.00**, **ranked 1st in the graduating class**).
+**M.Sc. student in Information and Communication Engineering** at *Noakhali Science and Technology University* (B.Sc. CGPA: **3.90/4.00**, **ranked 1st in the graduating class**).
 
 My current research is on **AI for next-generation wireless communication and ISAC** and on **quantum machine learning**. My earlier work applied **explainable machine learning** to clinical decision support.
 
